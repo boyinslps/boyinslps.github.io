@@ -1,5 +1,18 @@
 [
  {
+  "repo": "typehero",
+  "title": "typehero",
+  "desc": "",
+  "explicit": false,
+  "pages": [
+   {
+    "t": "typehero",
+    "d": "",
+    "u": "typehero/"
+   }
+  ]
+ },
+ {
   "repo": "pcclass",
   "title": "pcclass",
   "desc": "",
@@ -22,19 +35,6 @@
     "t": "樂高競賽課程（SPIKE Prime）",
     "d": "搭配官方 App 的闖關學習單",
     "u": "lego-course/"
-   }
-  ]
- },
- {
-  "repo": "typehero",
-  "title": "typehero",
-  "desc": "",
-  "explicit": false,
-  "pages": [
-   {
-    "t": "typehero",
-    "d": "",
-    "u": "typehero/"
    }
   ]
  },
