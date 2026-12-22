@@ -1,18 +1,5 @@
 [
  {
-  "repo": "pcclass",
-  "title": "pcclass",
-  "desc": "",
-  "explicit": false,
-  "pages": [
-   {
-    "t": "pcclass",
-    "d": "",
-    "u": "pcclass/"
-   }
-  ]
- },
- {
   "repo": "robot-quest",
   "title": "機器人闖關",
   "desc": "國小機器人校隊選手篩選測驗（積木程式，前端 mockup）",
@@ -35,6 +22,19 @@
     "t": "樂高競賽課程（SPIKE Prime）",
     "d": "搭配官方 App 的闖關學習單",
     "u": "lego-course/"
+   }
+  ]
+ },
+ {
+  "repo": "pcclass",
+  "title": "pcclass",
+  "desc": "",
+  "explicit": false,
+  "pages": [
+   {
+    "t": "pcclass",
+    "d": "",
+    "u": "pcclass/"
    }
   ]
  },
