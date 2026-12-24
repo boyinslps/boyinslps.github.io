@@ -13,6 +13,19 @@
   ]
  },
  {
+  "repo": "homework-grading-assistant",
+  "title": "homework-grading-assistant",
+  "desc": "說一句話，AI 幫老師評完一整班的作業。去識別、每一分附依據、MCP 接任何 Agent｜AI-assisted homework grading over MCP, privacy first",
+  "explicit": false,
+  "pages": [
+   {
+    "t": "homework-grading-assistant",
+    "d": "說一句話，AI 幫老師評完一整班的作業。去識別、每一分附依據、MCP 接任何 Agent｜AI-assisted homework grading over MCP, privacy first",
+    "u": "homework-grading-assistant/"
+   }
+  ]
+ },
+ {
   "repo": "robot-quest",
   "title": "機器人闖關",
   "desc": "國小機器人校隊選手篩選測驗（積木程式，前端 mockup）",
